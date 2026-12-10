@@ -1,0 +1,9 @@
+name: PlayerTracker
+version: 1.0.1
+main: com.example.playertracker.PlayerTracker
+api-version: '26.2'
+description: Track players using their last 45-minute location ping.
+commands:
+  compass:
+    description: Gives a tracking compass and opens the player selector.
+    usage: /compass
